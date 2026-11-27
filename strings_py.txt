@@ -1,0 +1,36 @@
+####strings:
+
+x='java'
+print(x.upper())
+print(x.lower())
+
+y= 'hello world'
+print(y.title())
+print(y.capitalize())
+
+#strip
+z='    hii world'
+print(z.lstrip())
+print(z.rstrip())
+
+#split
+x="apple,banana,orange"
+y=x.split(",")
+print(y)
+
+#string slicing
+x='hello world'
+print(x[0:5])
+print(x[6:])
+
+
+####output
+JAVA
+java
+Hello World
+Hello world
+hii world
+    hii world
+['apple', 'banana', 'orange']
+hello
+world
